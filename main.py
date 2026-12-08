@@ -14,7 +14,7 @@ import os
 
 ENTRY = (
     "SOL bottoms at $58.85 in the next 24 hours, holding the $58.63 shelf "
-    "tested twice in 48 hours as the 7-day -18.6% flush runs out of sellers."
+    "tested twice in 48 hours as the 7-day -18.6% flush exhausts its sellers."
 )
 
 
